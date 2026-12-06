@@ -80,3 +80,6 @@ AGENTS.md
 .cowork/
 .claude/
 .test-dist
+
+# security sweep
+*.key
